@@ -1,0 +1,13 @@
+[project]
+name = "a2ui-poc-backend"
+version = "0.1.0"
+description = "Minimal A2UI client-facing POC backend."
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi>=0.135.0",
+  "mcp>=1.26.0",
+  "uvicorn>=0.40.0",
+]
+
+[tool.uv]
+package = false
